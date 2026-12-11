@@ -12,8 +12,9 @@ author_profile: false
     gap: 1.5em;
     margin-bottom: 1.5em;
 }
-.video-grid figure{ margin: 0; }
+.video-grid figure{ margin: 0; display: block; }  /* theme makes figure a flex box, which collapses the video frame to 0 width */
 .video-frame{
+    width: 100%;
     position: relative;
     padding-bottom: 56.25%;
     height: 0;
