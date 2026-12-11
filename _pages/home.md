@@ -5,8 +5,10 @@ sitemap: false
 permalink: index.html
 ---
 <center>
-<img src=" /../assets/images/horizon.png" width="50%"/>
+<img src="/assets/images/funded-by-eu.svg" width="50%" alt="Funded by the European Union"/>
 </center>
+
+<p style="text-align:center; font-size:0.85em;">COVER has received funding from the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101086228.</p>
 
 
 
