@@ -15,46 +15,46 @@ author_profile: false
 
 # Public deliverables
 
-COVER (Cooperative and Intelligent Unmanned Aerial Vehicles for Emergency Response Applications) has received funding from the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101086228. Its public deliverables are published by the European Commission on [CORDIS](https://cordis.europa.eu/project/id/101086228/results); the links below open them there. Further deliverables will be added once they are published.
+COVER (Cooperative and Intelligent Unmanned Aerial Vehicles for Emergency Response Applications) has received funding from the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101086228. Its public deliverables are published by the European Commission on [CORDIS](https://cordis.europa.eu/project/id/101086228/results); each title below links to that page, where the document can be downloaded. Further deliverables will be added once they are published.
 
 ## WP1 – Project Management
 
 | No. | Title |
 |---|---|
-| D1.2 | [Data Management Plan](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e501af5273) |
+| D1.2 | [Data Management Plan](https://cordis.europa.eu/project/id/101086228/results) |
 
 ## WP2 – Context-Aware and Service-Oriented U2X Networks
 
 | No. | Title |
 |---|---|
-| D2.1 | [Report on novel U2X networks for multi-UAV scenarios under 3D environment](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e5076352c4) |
-| D2.2 | [Report on end-to-end networking and resource scheduling scheme](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e50dbbc520) |
-| D2.3 | [Report on U2X-based applications context model and design](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e515af84f9) |
-| D2.4 | [Report on context-aware and service-oriented intelligent cross-layer scheme](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e52f5aa20b) |
+| D2.1 | [Report on novel U2X networks for multi-UAV scenarios under 3D environment](https://cordis.europa.eu/project/id/101086228/results) |
+| D2.2 | [Report on end-to-end networking and resource scheduling scheme](https://cordis.europa.eu/project/id/101086228/results) |
+| D2.3 | [Report on U2X-based applications context model and design](https://cordis.europa.eu/project/id/101086228/results) |
+| D2.4 | [Report on context-aware and service-oriented intelligent cross-layer scheme](https://cordis.europa.eu/project/id/101086228/results) |
 
 ## WP3 – Efficient and Robust Cooperative UAV Sensing and Computing Schemes
 
 | No. | Title |
 |---|---|
-| D3.1 | [Report on cooperative sensing and computing framework and mechanisms in UAV networks](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e5088ac143) |
-| D3.2 | [Report on secure, privacy-preserved and incentive-based data sharing scheme](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e511d98eaf) |
-| D3.3 | [Report on efficient cooperative sensing scheme for flying and ground environment](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e52f5a9306) |
-| D3.4 | [Report on cooperative flying and ground edge computing design for emergency applications](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e52f5ab14a) |
-| D3.5 | [Report on testing and results of cooperative UAV sensing and computing schemes](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e52f5a9acb) |
+| D3.1 | [Report on cooperative sensing and computing framework and mechanisms in UAV networks](https://cordis.europa.eu/project/id/101086228/results) |
+| D3.2 | [Report on secure, privacy-preserved and incentive-based data sharing scheme](https://cordis.europa.eu/project/id/101086228/results) |
+| D3.3 | [Report on efficient cooperative sensing scheme for flying and ground environment](https://cordis.europa.eu/project/id/101086228/results) |
+| D3.4 | [Report on cooperative flying and ground edge computing design for emergency applications](https://cordis.europa.eu/project/id/101086228/results) |
+| D3.5 | [Report on testing and results of cooperative UAV sensing and computing schemes](https://cordis.europa.eu/project/id/101086228/results) |
 
 ## WP4 – Intelligent Cooperative UAV Control for Emergency Response Applications
 
 | No. | Title |
 |---|---|
-| D4.1 | [Report on adaptive formation generation and maintenance of networked UAV systems for ERAs](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e51eb9e53c) |
-| D4.2 | [Report on CSC-based UAV safety-critical collision avoidance and flying cooperation scheme](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e530f52281) |
+| D4.1 | [Report on adaptive formation generation and maintenance of networked UAV systems for ERAs](https://cordis.europa.eu/project/id/101086228/results) |
+| D4.2 | [Report on CSC-based UAV safety-critical collision avoidance and flying cooperation scheme](https://cordis.europa.eu/project/id/101086228/results) |
 
 ## WP5 – Dissemination, Standardisation, Exploitation and Communication
 
 | No. | Title |
 |---|---|
-| D5.1 | [Project website](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e5009ef274) |
-| D5.2 | [COVER summer school I](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e50fd5c654) |
-| D5.4 | [School outreach activities I](https://ec.europa.eu/research/participants/documents/downloadPublic?appId=PPGMS&documentIds=080166e52ea85794) |
+| D5.1 | [Project website](https://cordis.europa.eu/project/id/101086228/results) |
+| D5.2 | [COVER summer school I](https://cordis.europa.eu/project/id/101086228/results) |
+| D5.4 | [School outreach activities I](https://cordis.europa.eu/project/id/101086228/results) |
 
 *ERA: emergency response application; CSC: cooperative sensing and computing; U2X: UAV-to-everything.*
