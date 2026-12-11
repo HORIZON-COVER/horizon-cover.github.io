@@ -49,10 +49,33 @@ COVER (Cooperative and Intelligent Unmanned Aerial Vehicles for Emergency Respon
 | D4.1 | [Report on adaptive formation generation and maintenance of networked UAV systems for ERAs](https://cordis.europa.eu/project/id/101086228/results) |
 | D4.2 | [Report on CSC-based UAV safety-critical collision avoidance and flying cooperation scheme](https://cordis.europa.eu/project/id/101086228/results) |
 
-**Video (D4.1):** simulation of a UAV swarm that follows an obstacle-free path and adapts its formation to satisfy a mission given in temporal logic.
+### Videos
 
-<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
-  <iframe src="https://www.youtube-nocookie.com/embed/r1aecBOeDq0" title="Automated Formation Control Synthesis from Temporal Logic Specifications" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.5em;">
+  <figure style="margin:0;">
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+      <iframe src="https://www.youtube-nocookie.com/embed/r1aecBOeDq0" title="Automated Formation Control Synthesis from Temporal Logic Specifications" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption style="font-size:0.8em;">Automated Formation Control Synthesis from Temporal Logic Specifications (D4.1)</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+      <iframe src="https://www.youtube-nocookie.com/embed/-0KMY1w0X18" title="VernaCopter: Disambiguated Natural-Language-Driven Robot via Formal Specifications" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption style="font-size:0.8em;">VernaCopter: Disambiguated Natural-Language-Driven Robot via Formal Specifications (D4.1)</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+      <iframe src="https://www.youtube-nocookie.com/embed/7TjrVCJQswM" title="Integrating Opinion Dynamics into Safety Control for Decentralized Airplane Encounter Resolution" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption style="font-size:0.8em;">Integrating Opinion Dynamics into Safety Control for Decentralized Airplane Encounter Resolution (D4.2)</figcaption>
+  </figure>
+  <figure style="margin:0;">
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+      <iframe src="https://www.youtube-nocookie.com/embed/r8v7qULA3fM" title="Avoiding Deadlocks Is Not Enough: Analysis and Resolution of Blocked Airplanes" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption style="font-size:0.8em;">Avoiding Deadlocks Is Not Enough: Analysis and Resolution of Blocked Airplanes (D4.2)</figcaption>
+  </figure>
 </div>
 
 ## WP5 – Dissemination, Standardisation, Exploitation and Communication
