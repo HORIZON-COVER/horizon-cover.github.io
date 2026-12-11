@@ -1,7 +1,7 @@
 ---
 title: "Events & News"
 permalink: /news/
-layout: posts
+layout: archive
 author_profile: false
 ---
 
@@ -27,11 +27,30 @@ author_profile: false
     border: 0;
 }
 .video-grid figcaption, figure figcaption{ font-size: 0.8em; }
+.news-list ul{ list-style: none; padding-left: 0; }
+.news-list li{ margin-bottom: 0.4em; }
+.news-date{ display: inline-block; min-width: 7em; color: #7a8288; font-size: 0.85em; }
 </style>
 
-COVER shares its results with researchers, industry and the public: through papers and conference talks, workshops and a summer school, industry events, public outreach and videos. Below are highlights, followed by our news posts. Our papers are listed on the [Publications](/publications/) page and our published reports on the [Deliverables](/deliverables/) page.
+COVER shares its results with researchers, industry and the public: through papers and conference talks, workshops and a summer school, industry events, public outreach and videos. Our papers are listed on the [Publications](/publications/) page and our published reports on the [Deliverables](/deliverables/) page.
 
-## Videos
+## News
+
+{% assign postsByYear = site.posts | where_exp: "item", "item.hidden != true" | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+<div class="news-list">
+{% for year in postsByYear %}
+<h3>{{ year.name }}</h3>
+<ul>
+{% for post in year.items %}
+  <li><span class="news-date">{{ post.date | date: "%-d %B" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
+{% endfor %}
+</div>
+
+## Highlights
+
+### Videos
 
 Simulations and experiments from WP4, *Intelligent Cooperative UAV Control for Emergency Response Applications* (TU/e), made by Shuhao Qi.
 
@@ -62,7 +81,7 @@ Simulations and experiments from WP4, *Intelligent Cooperative UAV Control for E
   </figure>
 </div>
 
-## Workshops and summer school
+### Workshops and summer school
 
 **Workshop at the European Control Conference, 25 June 2024, KTH Stockholm.** *Advanced sensory-based estimation and control of autonomous vehicles: from theory to practice*, co-organised by Zhiyong Sun (TU/e), with 30 international attendees. [Workshop website](https://sites.google.com/view/2024ecc-workshop/home-page).
 
@@ -73,7 +92,7 @@ Simulations and experiments from WP4, *Intelligent Cooperative UAV Control for E
   <figcaption>Speakers and participants of the first COVER summer school, TU/e, July 2024.</figcaption>
 </figure>
 
-## Conferences and talks
+### Conferences and talks
 
 COVER results have been presented at, among others:
 
@@ -89,7 +108,7 @@ COVER results have been presented at, among others:
 
 Researchers on COVER staff exchanges also gave seminars at their host organisations, for example Ming Xiao (KTH) on distributed machine learning for UAVs at Ranplan Wireless, November 2023.
 
-## Industry
+### Industry
 
 In March 2025 our SME partner **Ranplan Wireless** showed COVER at IEEE WCNC 2025 in Milan, with the project flyer on its booth.
 
@@ -98,7 +117,7 @@ In March 2025 our SME partner **Ranplan Wireless** showed COVER at IEEE WCNC 202
   <figcaption>The COVER flyer (front left) on the Ranplan Wireless booth at IEEE WCNC 2025, Milan.</figcaption>
 </figure>
 
-## Public outreach
+### Public outreach
 
 In June 2025 the University of Göttingen team brought COVER to the **Göttingen Night of Science**, which drew about 25,000 visitors, among them many children, teenagers and families. A screen showed drone demonstrations from TU/e's Autonomous Motion Control Lab: aggressive quadrotor flight, obstacle avoidance, safe stabilisation, drone swarms and autonomous landing (report D5.4).
 
@@ -108,5 +127,3 @@ In June 2025 the University of Göttingen team brought COVER to the **Göttingen
 </figure>
 
 <p style="font-size:0.8em;">COVER has received funding from the European Union's Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101086228. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them.</p>
-
-## News

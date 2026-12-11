@@ -16,6 +16,23 @@ Unmanned Aerial Vehicles (UAVs) are the promising technologies for the emergency
 
 
 
+<div class="home-news">
+<h2>Latest news</h2>
+<ul>
+{% for post in site.posts limit:5 %}
+  <li><span class="home-news__date">{{ post.date | date: "%-d %B %Y" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}
+</ul>
+<p><a href="/news/">All events &amp; news &rarr;</a></p>
+</div>
+
+<style>
+.home-news{ margin: 1.5em 0 2em; }
+.home-news ul{ list-style: none; padding-left: 0; }
+.home-news li{ margin-bottom: 0.4em; }
+.home-news__date{ display: inline-block; min-width: 9.5em; color: #7a8288; font-size: 0.85em; }
+</style>
+
 <center>
 <img src=" /../assets/images/drone.png" width="100%"/>
 </center>
