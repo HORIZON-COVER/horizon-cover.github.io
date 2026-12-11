@@ -49,6 +49,12 @@ COVER (Cooperative and Intelligent Unmanned Aerial Vehicles for Emergency Respon
 | D4.1 | [Report on adaptive formation generation and maintenance of networked UAV systems for ERAs](https://cordis.europa.eu/project/id/101086228/results) |
 | D4.2 | [Report on CSC-based UAV safety-critical collision avoidance and flying cooperation scheme](https://cordis.europa.eu/project/id/101086228/results) |
 
+**Video (D4.1):** simulation of a UAV swarm that follows an obstacle-free path and adapts its formation to satisfy a mission given in temporal logic.
+
+<div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
+  <iframe src="https://www.youtube-nocookie.com/embed/r1aecBOeDq0" title="Automated Formation Control Synthesis from Temporal Logic Specifications" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
 ## WP5 – Dissemination, Standardisation, Exploitation and Communication
 
 | No. | Title |
