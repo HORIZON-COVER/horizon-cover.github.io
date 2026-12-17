@@ -24,16 +24,28 @@ excerpt: "Contacts and consortium of the COVER project on cooperative and intell
 
 
 ## Consortium
-* Eindhoven University of Technology
-* Georg-August-University Goettingen
-* KTH Royal Institute of Technology
-* CentraleSupelec - Université Paris-Saclay
-* Brunel University London
-* University of Essex
-* Ranplan Wireless Nework Design LTD
-* University of Northumaria at Newcastle
-* The University of Sydney (associate partner)
-* The University of Alberta (associate partner)
+The complete list of organisations is on [CORDIS](https://cordis.europa.eu/project/id/101086228).
+
+**Beneficiaries**
+* Eindhoven University of Technology, The Netherlands (coordinator)
+* KTH Royal Institute of Technology, Sweden
+* CentraleSupélec - Université Paris-Saclay, France
+* Georg-August-University Goettingen, Germany
+
+**Associated partners**
+* Brunel University London, UK
+* University of Essex, UK
+* Northumbria University at Newcastle, UK
+* University of Reading, UK
+* Ranplan Wireless Network Design Ltd, UK
+* Centre National de la Recherche Scientifique (CNRS), France
+* West Aquila S.r.l., Italy
+* Nanyang Technological University, Singapore
+* The University of Electro-Communications, Japan
+* The University of Sydney, Australia
+* University of Alberta, Canada
+* McMaster University, Canada
+* University of Pennsylvania, USA
 
 <center>
 <img src=" /../assets/images/partners.png" width="70%"/>
