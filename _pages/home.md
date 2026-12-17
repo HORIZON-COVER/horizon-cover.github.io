@@ -24,7 +24,7 @@ Unmanned Aerial Vehicles (UAVs) are the promising technologies for the emergency
   <li><span class="home-news__date">{{ post.date | date: "%-d %B %Y" }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
 {% endfor %}
 </ul>
-<p><a href="/news/">All events &amp; news &rarr;</a></p>
+<p><a href="/news/">All news &rarr;</a> · <a href="/events/">Exchanges, summer schools and conferences &rarr;</a></p>
 </div>
 
 <style>

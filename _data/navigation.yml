@@ -5,7 +5,9 @@ main:
     url: /deliverables/
   - title: "Publications"
     url: /publications/
-  - title: "Events & News"
+  - title: "News"
     url: /news/
+  - title: "Events"
+    url: /events/
   - title: "Contacts"
     url: /contacts/

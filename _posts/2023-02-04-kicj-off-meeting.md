@@ -1,6 +1,6 @@
 ---
 title: "Kick-off Meeting: 6, February 2023 "
-date: 2023-02-02T09:00-12:20
+date: 2023-02-06T09:00:00+01:00
 categories:
   - blog
 tags:
