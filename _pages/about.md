@@ -16,7 +16,7 @@ excerpt: "About COVER: cooperative and intelligent UAVs for emergency response a
 }
 </style>
 
-## <font color=Blue>Project Introduction</font> 
+## Project Introduction
 
 The climate change is now one of the biggest threats faced by our natural world and leads to many extreme weather events, flooding, wildfires and heatwaves. Unmanned Aerial Vehicles (UAVs) are the promising technologies for the emergency response applications (ERAs) to provide more efficient and faster services to save lives and reduce economic loss. This project aims to develop an innovative cooperative, connected and intelligent UAVs (CIUs) for ERAs, where sensing and computing resources, and flying information from
 individual UAV could be shared and exploited through effective communications and control of the CIUs.Specifically, context-aware and service-oriented UAV-to-everything (U2X) networks; robust cooperative UAV sensing and computing (CSC) schemes and intelligent cooperative UAV control strategies for ERAs will be investigated. An international inter-sector and inter-disciplinary consortium consisting of world leading academic institutions and prominent industrial partners is created to collaborate on developing novel
