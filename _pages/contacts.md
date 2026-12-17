@@ -24,8 +24,6 @@ excerpt: "Contacts and consortium of the COVER project on cooperative and intell
 
 
 ## Consortium
-The complete list of organisations is on [CORDIS](https://cordis.europa.eu/project/id/101086228).
-
 **Beneficiaries**
 * Eindhoven University of Technology, The Netherlands (coordinator)
 * KTH Royal Institute of Technology, Sweden
