@@ -1,6 +1,6 @@
 ---
 title: "Shuhao Qi defends his PhD thesis"
-date: 2026-12-11T08:00:00+01:00
+date: 2026-12-09T11:00:00+01:00
 categories:
   - news
 tags:
