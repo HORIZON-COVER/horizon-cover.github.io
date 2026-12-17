@@ -13,17 +13,22 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: European COVER Project
+title: "COVER: Cooperative and Intelligent UAVs for Emergency Response"
+masthead_title: "European COVER Project"
 # subtitle: European Horizon Project, 2021-Present
 #email:
-description: The website for  Cooperative & Intelligent UAV Project 
+description: "COVER is a Horizon Europe Marie Skłodowska-Curie Staff Exchanges project (grant agreement 101086228, 2023-2026) on cooperative, connected and intelligent drones (UAVs) for emergency response, coordinated by Eindhoven University of Technology (TU/e)."
   # this means to ignore newlines until "baseurl:"
   # Write an awesome description for your new site here. You can edit this
   # line in _config.yml. It will appear in your document head meta (for
   # Google search results) and in your feed.xml site description.
-twitter_username: username
-github_username: username
-url: "https://horizon-cover.github.io/"
+url: "https://horizon-cover.github.io"
+og_image: "/assets/images/cover_1.png"
+social:
+  type: Organization
+  name: "COVER project"
+  links:
+    - "https://cordis.europa.eu/project/id/101086228"
 repository: "HORIZON-COVER/horizon-cover.github.io"
 minimal_mistakes_skin: air
 logo: "/assets/images/logo.png"

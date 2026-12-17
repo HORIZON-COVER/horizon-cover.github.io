@@ -3,6 +3,7 @@ title: "Home"
 layout: home
 sitemap: false
 permalink: index.html
+excerpt: "COVER: cooperative, connected and intelligent drones (UAVs) for emergency response. Horizon Europe Marie Skłodowska-Curie Staff Exchanges project, grant 101086228, coordinated by TU/e."
 ---
 <center>
 <img src="/assets/images/funded-by-eu.svg" width="50%" alt="Funded by the European Union"/>

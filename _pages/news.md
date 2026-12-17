@@ -3,6 +3,7 @@ title: "Events & News"
 permalink: /news/
 layout: archive
 author_profile: false
+excerpt: "Events, news and videos of the COVER project on cooperative and intelligent UAVs for emergency response."
 ---
 
 <style>
@@ -110,7 +111,7 @@ Researchers on COVER staff exchanges also gave seminars at their host organisati
 
 ### Industry
 
-In March 2025 our SME partner **Ranplan Wireless** showed COVER at IEEE WCNC 2025 in Milan, with the project flyer on its booth.
+In March 2025 **Ranplan Wireless** showed COVER at IEEE WCNC 2025 in Milan, with the project flyer on its booth.
 
 <figure>
   <img src="/assets/images/news/wcnc2025-ranplan-booth.jpg" alt="COVER flyer on the Ranplan Wireless booth at IEEE WCNC 2025">

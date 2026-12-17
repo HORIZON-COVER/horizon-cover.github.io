@@ -3,6 +3,7 @@ title: "Contacts"
 permalink: /contacts/
 layout: default
 author_profile: false
+excerpt: "Contacts and consortium of the COVER project on cooperative and intelligent UAVs for emergency response (Horizon Europe MSCA, grant 101086228)."
 ---
 
 

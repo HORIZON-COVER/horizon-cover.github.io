@@ -3,6 +3,7 @@ title: "Deliverables"
 layout: default
 permalink: /deliverables/
 author_profile: false
+excerpt: "Public deliverables of the COVER project (Horizon Europe MSCA, grant 101086228), published by the European Commission on CORDIS."
 ---
 
 <style>

@@ -4,6 +4,7 @@ title: "About"
 layout: default
 author_profile: false
 classes: wide
+excerpt: "About COVER: cooperative and intelligent UAVs for emergency response applications, a Horizon Europe MSCA Staff Exchanges project (grant 101086228)."
 ---
 
 <style>

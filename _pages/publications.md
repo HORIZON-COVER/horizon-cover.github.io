@@ -3,6 +3,7 @@ title: "Publications"
 layout: default
 permalink: /publications/
 author_profile: false
+excerpt: "Publications of the COVER project on U2X networks, cooperative UAV sensing and computing, and cooperative UAV control for emergency response."
 ---
 
 <style>
